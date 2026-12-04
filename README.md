@@ -104,3 +104,18 @@ A subagent is not: it must never run `memo`, because it cannot judge what
 is already known, and its notes would arrive duplicated and incorrectly.
 When you spawn one, write: `You are a subagent. Don't run memo.`
 ```
+
+
+## FAQ
+
+**Q: Is OptMem free for commercial use?**
+A: Yes! OptMem is licensed under the MIT License — do whatever you want.
+
+**Q: Which Java versions are supported?**
+A: Java 17 (LTS) and Java 21 (LTS). Older versions are not supported.
+
+**Q: Can I use OptMem with PostgreSQL instead of MySQL?**
+A: Absolutely. OptMem uses Spring Data JPA — any Hibernate-supported DB works.
+
+**Q: Where do I ask more questions?**
+A: Open a GitHub Issue or join our [Discord](https://discord.gg/OptMem).
