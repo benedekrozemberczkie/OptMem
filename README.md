@@ -119,3 +119,11 @@ A: Absolutely. OptMem uses Spring Data JPA — any Hibernate-supported DB works.
 
 **Q: Where do I ask more questions?**
 A: Open a GitHub Issue or join our [Discord](https://discord.gg/OptMem).
+
+
+## Data Safety Warning
+Always back up your data before upgrading.
+Custom low-level operations carry corruption risk.
+Test all migrations in staging first.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
